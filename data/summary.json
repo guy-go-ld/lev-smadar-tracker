@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29 03:53",
+ "generated_at": "2026-11-29 11:54",
  "screenings_total": 203,
  "screenings_final": 61,
  "screenings_excluded": 37,
@@ -283,11 +283,6 @@
   "expected_baseline": 336,
   "gaps_over_45min": [
    {
-    "start": "2026-11-25 22:41",
-    "end": "2026-11-26 05:11",
-    "minutes": 390
-   },
-   {
     "start": "2026-11-26 05:11",
     "end": "2026-11-26 14:46",
     "minutes": 575
@@ -331,6 +326,11 @@
     "start": "2026-11-28 22:52",
     "end": "2026-11-29 03:53",
     "minutes": 301
+   },
+   {
+    "start": "2026-11-29 03:53",
+    "end": "2026-11-29 11:54",
+    "minutes": 481
    }
   ]
  },
