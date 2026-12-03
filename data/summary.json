@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 11:07",
+ "generated_at": "2026-12-03 13:35",
  "screenings_total": 203,
  "screenings_final": 61,
  "screenings_excluded": 37,
@@ -273,7 +273,7 @@
    "weekday": "ה'",
    "start": "16:40",
    "film": "סוס פרא תשע",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -281,7 +281,7 @@
    "weekday": "ה'",
    "start": "19:00",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -289,7 +289,7 @@
    "weekday": "ה'",
    "start": "21:30",
    "film": "קלאב קיד",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -305,7 +305,7 @@
    "weekday": "ו'",
    "start": "21:00",
    "film": "אני רוקי",
-   "sold_so_far": 2,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -313,7 +313,7 @@
    "weekday": "ש'",
    "start": "11:00",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -321,7 +321,7 @@
    "weekday": "ש'",
    "start": "13:45",
    "film": "סוס פרא תשע",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -329,7 +329,7 @@
    "weekday": "ש'",
    "start": "16:15",
    "film": "לאן لوين",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -449,7 +449,7 @@
    "weekday": "ד'",
    "start": "19:00",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -465,7 +465,7 @@
    "weekday": "ב'",
    "start": "19:00",
    "film": "טרום בכורה - הבית על שפת האגם",
-   "sold_so_far": 0,
+   "sold_so_far": 6,
    "excluded": ""
   },
   {
@@ -473,20 +473,15 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "טרום בכורה מיוחד למנויי לב - פיורד",
-   "sold_so_far": 0,
+   "sold_so_far": 11,
    "excluded": ""
   }
  ],
  "coverage_7d": {
-  "runs": 19,
-  "ok": 19,
+  "runs": 17,
+  "ok": 17,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-11-28 06:09",
-    "end": "2026-11-28 15:03",
-    "minutes": 534
-   },
    {
     "start": "2026-11-28 15:03",
     "end": "2026-11-28 22:52",
@@ -531,6 +526,11 @@
     "start": "2026-12-01 13:13",
     "end": "2026-12-02 11:07",
     "minutes": 1314
+   },
+   {
+    "start": "2026-12-02 11:07",
+    "end": "2026-12-03 13:35",
+    "minutes": 1588
    }
   ]
  },
