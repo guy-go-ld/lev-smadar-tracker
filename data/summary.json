@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04 18:17",
- "screenings_total": 206,
+ "generated_at": "2026-12-05 01:22",
+ "screenings_total": 208,
  "screenings_final": 61,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -25,7 +25,7 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2026-12-03",
+ "last_screening": "2026-12-04",
  "avg_per_screening": 13.2,
  "by_weekday": {
   "א'": {
@@ -269,27 +269,11 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-04",
-   "weekday": "ו'",
-   "start": "19:00",
-   "film": "לאן لوين",
-   "sold_so_far": 4,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-04",
-   "weekday": "ו'",
-   "start": "21:00",
-   "film": "אני רוקי",
-   "sold_so_far": 5,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-05",
    "weekday": "ש'",
    "start": "11:00",
    "film": "אני רוקי",
-   "sold_so_far": 7,
+   "sold_so_far": 9,
    "excluded": ""
   },
   {
@@ -297,7 +281,7 @@
    "weekday": "ש'",
    "start": "13:45",
    "film": "סוס פרא תשע",
-   "sold_so_far": 5,
+   "sold_so_far": 7,
    "excluded": ""
   },
   {
@@ -459,11 +443,6 @@
   "expected_baseline": 336,
   "gaps_over_45min": [
    {
-    "start": "2026-11-29 03:53",
-    "end": "2026-11-29 11:54",
-    "minutes": 481
-   },
-   {
     "start": "2026-11-29 11:54",
     "end": "2026-11-29 20:36",
     "minutes": 522
@@ -507,6 +486,11 @@
     "start": "2026-12-04 09:23",
     "end": "2026-12-04 18:17",
     "minutes": 534
+   },
+   {
+    "start": "2026-12-04 18:17",
+    "end": "2026-12-05 01:22",
+    "minutes": 425
    }
   ]
  },
