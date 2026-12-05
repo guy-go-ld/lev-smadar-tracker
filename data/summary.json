@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05 15:45",
- "screenings_total": 210,
+ "generated_at": "2026-12-05 23:35",
+ "screenings_total": 213,
  "screenings_final": 61,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -269,30 +269,6 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-05",
-   "weekday": "ש'",
-   "start": "16:15",
-   "film": "לאן لوين",
-   "sold_so_far": 25,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "ש'",
-   "start": "18:30",
-   "film": "אני רוקי",
-   "sold_so_far": 8,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-05",
-   "weekday": "ש'",
-   "start": "21:10",
-   "film": "קלאב קיד",
-   "sold_so_far": 5,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-06",
    "weekday": "א'",
    "start": "16:45",
@@ -409,7 +385,7 @@
    "weekday": "ב'",
    "start": "19:00",
    "film": "טרום בכורה - הבית על שפת האגם",
-   "sold_so_far": 6,
+   "sold_so_far": 8,
    "excluded": ""
   },
   {
@@ -426,11 +402,6 @@
   "ok": 15,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-11-30 02:48",
-    "end": "2026-11-30 11:10",
-    "minutes": 502
-   },
    {
     "start": "2026-11-30 11:10",
     "end": "2026-12-01 00:39",
@@ -475,6 +446,11 @@
     "start": "2026-12-05 06:36",
     "end": "2026-12-05 15:45",
     "minutes": 549
+   },
+   {
+    "start": "2026-12-05 15:45",
+    "end": "2026-12-05 23:35",
+    "minutes": 470
    }
   ]
  },
