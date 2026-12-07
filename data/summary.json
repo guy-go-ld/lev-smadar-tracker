@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07 03:15",
+ "generated_at": "2026-12-07 11:57",
  "screenings_total": 216,
  "screenings_final": 61,
  "screenings_excluded": 37,
@@ -273,7 +273,7 @@
    "weekday": "ב'",
    "start": "16:30",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 5,
    "excluded": ""
   },
   {
@@ -281,7 +281,7 @@
    "weekday": "ב'",
    "start": "19:00",
    "film": "קלאב קיד",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -313,7 +313,7 @@
    "weekday": "ג'",
    "start": "16:15",
    "film": "לאן لوين",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -361,7 +361,7 @@
    "weekday": "ב'",
    "start": "19:00",
    "film": "טרום בכורה - הבית על שפת האגם",
-   "sold_so_far": 8,
+   "sold_so_far": 10,
    "excluded": ""
   },
   {
@@ -369,7 +369,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "טרום בכורה מיוחד למנויי לב - פיורד",
-   "sold_so_far": 27,
+   "sold_so_far": 29,
    "excluded": ""
   }
  ],
@@ -378,11 +378,6 @@
   "ok": 15,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-03 13:35",
-    "end": "2026-12-04 09:23",
-    "minutes": 1188
-   },
    {
     "start": "2026-12-04 09:23",
     "end": "2026-12-04 18:17",
@@ -427,6 +422,11 @@
     "start": "2026-12-06 21:11",
     "end": "2026-12-07 03:15",
     "minutes": 364
+   },
+   {
+    "start": "2026-12-07 03:15",
+    "end": "2026-12-07 11:57",
+    "minutes": 522
    }
   ]
  },
