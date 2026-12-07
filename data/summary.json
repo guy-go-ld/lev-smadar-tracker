@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07 11:57",
- "screenings_total": 216,
+ "generated_at": "2026-12-08 01:44",
+ "screenings_total": 219,
  "screenings_final": 61,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -25,7 +25,7 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2026-12-06",
+ "last_screening": "2026-12-07",
  "avg_per_screening": 13.2,
  "by_weekday": {
   "א'": {
@@ -269,30 +269,6 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-07",
-   "weekday": "ב'",
-   "start": "16:30",
-   "film": "אני רוקי",
-   "sold_so_far": 5,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-07",
-   "weekday": "ב'",
-   "start": "19:00",
-   "film": "קלאב קיד",
-   "sold_so_far": 2,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-07",
-   "weekday": "ב'",
-   "start": "21:30",
-   "film": "לאן لوين",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-08",
    "weekday": "ג'",
    "start": "11:00",
@@ -305,7 +281,7 @@
    "weekday": "ג'",
    "start": "13:45",
    "film": "סוס פרא תשע",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -361,7 +337,7 @@
    "weekday": "ב'",
    "start": "19:00",
    "film": "טרום בכורה - הבית על שפת האגם",
-   "sold_so_far": 10,
+   "sold_so_far": 16,
    "excluded": ""
   },
   {
@@ -378,11 +354,6 @@
   "ok": 15,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-04 09:23",
-    "end": "2026-12-04 18:17",
-    "minutes": 534
-   },
    {
     "start": "2026-12-04 18:17",
     "end": "2026-12-05 01:22",
@@ -427,6 +398,11 @@
     "start": "2026-12-07 03:15",
     "end": "2026-12-07 11:57",
     "minutes": 522
+   },
+   {
+    "start": "2026-12-07 11:57",
+    "end": "2026-12-08 01:44",
+    "minutes": 827
    }
   ]
  },
