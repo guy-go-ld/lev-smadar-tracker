@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08 01:44",
+ "generated_at": "2026-12-08 10:40",
  "screenings_total": 219,
  "screenings_final": 61,
  "screenings_excluded": 37,
@@ -273,7 +273,7 @@
    "weekday": "ג'",
    "start": "11:00",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 5,
    "excluded": ""
   },
   {
@@ -333,11 +333,179 @@
    "excluded": ""
   },
   {
+   "date": "2026-12-10",
+   "weekday": "ה'",
+   "start": "18:00",
+   "film": "אני רוקי",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "ה'",
+   "start": "20:40",
+   "film": "לראות את הכל",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "ו'",
+   "start": "12:00",
+   "film": "לראות את הכל",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "ו'",
+   "start": "15:20",
+   "film": "לראות את הכל",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "ו'",
+   "start": "18:50",
+   "film": "אני רוקי",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "ו'",
+   "start": "21:30",
+   "film": "לראות את הכל",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "ש'",
+   "start": "11:00",
+   "film": "לראות את הכל",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "ש'",
+   "start": "14:30",
+   "film": "סוס פרא תשע",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "ש'",
+   "start": "17:00",
+   "film": "אני רוקי",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "ש'",
+   "start": "19:40",
+   "film": "לראות את הכל",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "א'",
+   "start": "15:40",
+   "film": "לראות את הכל",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "א'",
+   "start": "22:15",
+   "film": "אני רוקי",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "ב'",
+   "start": "16:20",
+   "film": "אני רוקי",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
    "date": "2026-12-14",
    "weekday": "ב'",
    "start": "19:00",
    "film": "טרום בכורה - הבית על שפת האגם",
-   "sold_so_far": 16,
+   "sold_so_far": 18,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "ב'",
+   "start": "22:00",
+   "film": "סוס פרא תשע",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "ג'",
+   "start": "10:50",
+   "film": "אני רוקי",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "ג'",
+   "start": "13:25",
+   "film": "לראות את הכל",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "ג'",
+   "start": "16:45",
+   "film": "לאן لوين",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "ג'",
+   "start": "18:45",
+   "film": "אני רוקי",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "ג'",
+   "start": "21:15",
+   "film": "לראות את הכל",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "ד'",
+   "start": "18:00",
+   "film": "אני רוקי",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "ד'",
+   "start": "20:40",
+   "film": "לראות את הכל",
+   "sold_so_far": 0,
    "excluded": ""
   },
   {
@@ -350,15 +518,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 15,
-  "ok": 15,
+  "runs": 16,
+  "ok": 16,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-04 18:17",
-    "end": "2026-12-05 01:22",
-    "minutes": 425
-   },
    {
     "start": "2026-12-05 01:22",
     "end": "2026-12-05 06:36",
@@ -403,6 +566,11 @@
     "start": "2026-12-07 11:57",
     "end": "2026-12-08 01:44",
     "minutes": 827
+   },
+   {
+    "start": "2026-12-08 01:44",
+    "end": "2026-12-08 10:40",
+    "minutes": 536
    }
   ]
  },
