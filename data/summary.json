@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08 10:40",
- "screenings_total": 219,
- "screenings_final": 61,
+ "generated_at": "2026-12-08 22:54",
+ "screenings_total": 224,
+ "screenings_final": 62,
  "screenings_excluded": 37,
  "excluded_events": {
   "חול המועד סוכות": {
@@ -25,8 +25,8 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2026-12-07",
- "avg_per_screening": 13.2,
+ "last_screening": "2026-12-08",
+ "avg_per_screening": 13.1,
  "by_weekday": {
   "א'": {
    "screenings": 9,
@@ -39,9 +39,9 @@
    "total": 51
   },
   "ג'": {
-   "screenings": 10,
-   "avg": 18.2,
-   "total": 182
+   "screenings": 11,
+   "avg": 17.0,
+   "total": 187
   },
   "ד'": {
    "screenings": 3,
@@ -66,9 +66,9 @@
  },
  "by_slot": {
   "בוקר (<12)": {
-   "screenings": 7,
-   "avg": 20.6,
-   "total": 144
+   "screenings": 8,
+   "avg": 18.6,
+   "total": 149
   },
   "צהריים (12-16)": {
    "screenings": 8,
@@ -113,9 +113,9 @@
    "total": 28
   },
   "ג'|בוקר (<12)": {
-   "screenings": 2,
-   "avg": 12.5,
-   "total": 25
+   "screenings": 3,
+   "avg": 10.0,
+   "total": 30
   },
   "ג'|צהריים (12-16)": {
    "screenings": 3,
@@ -213,6 +213,11 @@
    "screenings": 1,
    "avg": 5.0,
    "total": 5
+  },
+  "2026-W50": {
+   "screenings": 1,
+   "avg": 5.0,
+   "total": 5
   }
  },
  "by_film": {
@@ -265,55 +270,20 @@
    "screenings": 1,
    "avg": 5.0,
    "total": 5
+  },
+  "אני רוקי": {
+   "screenings": 1,
+   "avg": 5.0,
+   "total": 5
   }
  },
  "upcoming": [
-  {
-   "date": "2026-12-08",
-   "weekday": "ג'",
-   "start": "11:00",
-   "film": "אני רוקי",
-   "sold_so_far": 5,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "ג'",
-   "start": "13:45",
-   "film": "סוס פרא תשע",
-   "sold_so_far": 2,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "ג'",
-   "start": "16:15",
-   "film": "לאן لوين",
-   "sold_so_far": 2,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "ג'",
-   "start": "18:30",
-   "film": "אני רוקי",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-08",
-   "weekday": "ג'",
-   "start": "21:10",
-   "film": "סוס פרא תשע",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
   {
    "date": "2026-12-09",
    "weekday": "ד'",
    "start": "16:40",
    "film": "סוס פרא תשע",
-   "sold_so_far": 2,
+   "sold_so_far": 5,
    "excluded": ""
   },
   {
@@ -377,7 +347,7 @@
    "weekday": "ו'",
    "start": "21:30",
    "film": "לראות את הכל",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -441,7 +411,7 @@
    "weekday": "ב'",
    "start": "19:00",
    "film": "טרום בכורה - הבית על שפת האגם",
-   "sold_so_far": 18,
+   "sold_so_far": 22,
    "excluded": ""
   },
   {
@@ -513,7 +483,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "טרום בכורה מיוחד למנויי לב - פיורד",
-   "sold_so_far": 29,
+   "sold_so_far": 34,
    "excluded": ""
   }
  ],
@@ -522,11 +492,6 @@
   "ok": 16,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-05 01:22",
-    "end": "2026-12-05 06:36",
-    "minutes": 314
-   },
    {
     "start": "2026-12-05 06:36",
     "end": "2026-12-05 15:45",
@@ -571,6 +536,11 @@
     "start": "2026-12-08 01:44",
     "end": "2026-12-08 10:40",
     "minutes": 536
+   },
+   {
+    "start": "2026-12-08 10:40",
+    "end": "2026-12-08 22:54",
+    "minutes": 734
    }
   ]
  },

@@ -218,3 +218,8 @@ date,week,weekday,start,slot,film,tickets_est,last_seen_min_before,status,film_e
 2026-12-07,2026-W50,ב',16:30,ערב מוקדם (16-19),אני רוקי,5,273,partial,I Play Rocky,128,en,לב 1,github,
 2026-12-07,2026-W50,ב',19:00,ערב (19+),קלאב קיד,2,423,partial,Club Kid,122,en,לב 1,github,
 2026-12-07,2026-W50,ב',21:30,ערב (19+),לאן لوين,0,573,partial,Where To,95,he,לב 1,github,
+2026-12-08,2026-W50,ג',11:00,בוקר (<12),אני רוקי,5,20,final,I Play Rocky,128,en,לב 1,github,
+2026-12-08,2026-W50,ג',13:45,צהריים (12-16),סוס פרא תשע,2,185,partial,Wild Horse Nine,118,en,לב 1,github,
+2026-12-08,2026-W50,ג',16:15,ערב מוקדם (16-19),לאן لوين,2,335,partial,Where To,95,he,לב 1,github,
+2026-12-08,2026-W50,ג',18:30,ערב מוקדם (16-19),אני רוקי,0,470,partial,I Play Rocky,128,en,לב 1,github,
+2026-12-08,2026-W50,ג',21:10,ערב (19+),סוס פרא תשע,0,630,partial,Wild Horse Nine,118,en,לב 1,github,
