@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-09 21:17",
- "screenings_total": 226,
- "screenings_final": 62,
+ "generated_at": "2026-12-10 10:23",
+ "screenings_total": 227,
+ "screenings_final": 63,
  "screenings_excluded": 37,
  "excluded_events": {
   "חול המועד סוכות": {
@@ -26,7 +26,7 @@
  "based_on": "final",
  "first_screening": "2026-09-27",
  "last_screening": "2026-12-09",
- "avg_per_screening": 13.1,
+ "avg_per_screening": 13.0,
  "by_weekday": {
   "א'": {
    "screenings": 9,
@@ -44,9 +44,9 @@
    "total": 187
   },
   "ד'": {
-   "screenings": 3,
-   "avg": 7.7,
-   "total": 23
+   "screenings": 4,
+   "avg": 6.8,
+   "total": 27
   },
   "ה'": {
    "screenings": 7,
@@ -81,9 +81,9 @@
    "total": 308
   },
   "ערב (19+)": {
-   "screenings": 20,
-   "avg": 10.1,
-   "total": 202
+   "screenings": 21,
+   "avg": 9.8,
+   "total": 206
   }
  },
  "by_weekday_slot": {
@@ -183,9 +183,9 @@
    "total": 20
   },
   "ד'|ערב (19+)": {
-   "screenings": 1,
-   "avg": 3.0,
-   "total": 3
+   "screenings": 2,
+   "avg": 3.5,
+   "total": 7
   }
  },
  "by_week": {
@@ -215,9 +215,9 @@
    "total": 5
   },
   "2026-W50": {
-   "screenings": 1,
-   "avg": 5.0,
-   "total": 5
+   "screenings": 2,
+   "avg": 4.5,
+   "total": 9
   }
  },
  "by_film": {
@@ -275,17 +275,14 @@
    "screenings": 1,
    "avg": 5.0,
    "total": 5
+  },
+  "קלאב קיד": {
+   "screenings": 1,
+   "avg": 4.0,
+   "total": 4
   }
  },
  "upcoming": [
-  {
-   "date": "2026-12-09",
-   "weekday": "ד'",
-   "start": "21:30",
-   "film": "קלאב קיד",
-   "sold_so_far": 4,
-   "excluded": ""
-  },
   {
    "date": "2026-12-10",
    "weekday": "ה'",
@@ -299,7 +296,7 @@
    "weekday": "ה'",
    "start": "20:40",
    "film": "לראות את הכל",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -307,7 +304,7 @@
    "weekday": "ו'",
    "start": "12:00",
    "film": "לראות את הכל",
-   "sold_so_far": 0,
+   "sold_so_far": 1,
    "excluded": ""
   },
   {
@@ -347,7 +344,7 @@
    "weekday": "ש'",
    "start": "14:30",
    "film": "סוס פרא תשע",
-   "sold_so_far": 0,
+   "sold_so_far": 1,
    "excluded": ""
   },
   {
@@ -395,7 +392,7 @@
    "weekday": "ב'",
    "start": "19:00",
    "film": "טרום בכורה - הבית על שפת האגם",
-   "sold_so_far": 27,
+   "sold_so_far": 29,
    "excluded": ""
   },
   {
@@ -472,15 +469,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 17,
-  "ok": 17,
+  "runs": 18,
+  "ok": 18,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-05 23:35",
-    "end": "2026-12-06 04:45",
-    "minutes": 310
-   },
    {
     "start": "2026-12-06 04:45",
     "end": "2026-12-06 12:58",
@@ -525,6 +517,11 @@
     "start": "2026-12-09 07:23",
     "end": "2026-12-09 21:17",
     "minutes": 834
+   },
+   {
+    "start": "2026-12-09 21:17",
+    "end": "2026-12-10 10:23",
+    "minutes": 786
    }
   ]
  },
