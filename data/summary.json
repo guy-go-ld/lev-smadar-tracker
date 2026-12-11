@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11 03:49",
- "screenings_total": 229,
+ "generated_at": "2026-12-11 19:24",
+ "screenings_total": 232,
  "screenings_final": 63,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -25,7 +25,7 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2026-12-10",
+ "last_screening": "2026-12-11",
  "avg_per_screening": 13.0,
  "by_weekday": {
   "א'": {
@@ -286,33 +286,9 @@
   {
    "date": "2026-12-11",
    "weekday": "ו'",
-   "start": "12:00",
-   "film": "לראות את הכל",
-   "sold_so_far": 1,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-11",
-   "weekday": "ו'",
-   "start": "15:20",
-   "film": "לראות את הכל",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-11",
-   "weekday": "ו'",
-   "start": "18:50",
-   "film": "אני רוקי",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-11",
-   "weekday": "ו'",
    "start": "21:30",
    "film": "לראות את הכל",
-   "sold_so_far": 2,
+   "sold_so_far": 6,
    "excluded": ""
   },
   {
@@ -328,7 +304,7 @@
    "weekday": "ש'",
    "start": "14:30",
    "film": "סוס פרא תשע",
-   "sold_so_far": 1,
+   "sold_so_far": 5,
    "excluded": ""
   },
   {
@@ -336,7 +312,7 @@
    "weekday": "ש'",
    "start": "17:00",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -344,7 +320,7 @@
    "weekday": "ש'",
    "start": "19:40",
    "film": "לראות את הכל",
-   "sold_so_far": 2,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -448,7 +424,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "טרום בכורה מיוחד למנויי לב - פיורד",
-   "sold_so_far": 36,
+   "sold_so_far": 40,
    "excluded": ""
   },
   {
@@ -456,20 +432,15 @@
    "weekday": "ב'",
    "start": "19:30",
    "film": "הוסטל ז'בוטינסקי + שיח יוצרת",
-   "sold_so_far": 0,
+   "sold_so_far": 1,
    "excluded": ""
   }
  ],
  "coverage_7d": {
-  "runs": 18,
-  "ok": 18,
+  "runs": 17,
+  "ok": 17,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-06 12:58",
-    "end": "2026-12-06 21:11",
-    "minutes": 493
-   },
    {
     "start": "2026-12-06 21:11",
     "end": "2026-12-07 03:15",
@@ -514,6 +485,11 @@
     "start": "2026-12-10 10:23",
     "end": "2026-12-11 03:49",
     "minutes": 1046
+   },
+   {
+    "start": "2026-12-11 03:49",
+    "end": "2026-12-11 19:24",
+    "minutes": 935
    }
   ]
  },

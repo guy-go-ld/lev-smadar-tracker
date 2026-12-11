@@ -228,3 +228,6 @@ date,week,weekday,start,slot,film,tickets_est,last_seen_min_before,status,film_e
 2026-12-09,2026-W50,ד',21:30,ערב (19+),קלאב קיד,4,13,final,Club Kid,122,en,לב 1,github,
 2026-12-10,2026-W50,ה',18:00,ערב מוקדם (16-19),אני רוקי,0,457,partial,I Play Rocky,128,en,לב 1,github,
 2026-12-10,2026-W50,ה',20:40,ערב (19+),לראות את הכל,2,617,partial,You Can See Everything,174,en,לב 1,github,
+2026-12-11,2026-W50,ו',12:00,צהריים (12-16),לראות את הכל,1,491,partial,You Can See Everything,174,en,לב 1,github,
+2026-12-11,2026-W50,ו',15:20,צהריים (12-16),לראות את הכל,0,691,partial,You Can See Everything,174,en,לב 1,github,
+2026-12-11,2026-W50,ו',18:50,ערב מוקדם (16-19),אני רוקי,0,901,partial,I Play Rocky,128,en,לב 1,github,
