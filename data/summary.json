@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11 19:24",
- "screenings_total": 232,
+ "generated_at": "2026-12-12 10:55",
+ "screenings_total": 233,
  "screenings_final": 63,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -284,19 +284,11 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-11",
-   "weekday": "ו'",
-   "start": "21:30",
-   "film": "לראות את הכל",
-   "sold_so_far": 6,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-12",
    "weekday": "ש'",
    "start": "11:00",
    "film": "לראות את הכל",
-   "sold_so_far": 0,
+   "sold_so_far": 8,
    "excluded": ""
   },
   {
@@ -304,7 +296,7 @@
    "weekday": "ש'",
    "start": "14:30",
    "film": "סוס פרא תשע",
-   "sold_so_far": 5,
+   "sold_so_far": 7,
    "excluded": ""
   },
   {
@@ -312,7 +304,7 @@
    "weekday": "ש'",
    "start": "17:00",
    "film": "אני רוקי",
-   "sold_so_far": 2,
+   "sold_so_far": 6,
    "excluded": ""
   },
   {
@@ -344,7 +336,7 @@
    "weekday": "ב'",
    "start": "16:20",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -392,7 +384,7 @@
    "weekday": "ג'",
    "start": "18:45",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -437,15 +429,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 17,
-  "ok": 17,
+  "runs": 16,
+  "ok": 16,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-06 21:11",
-    "end": "2026-12-07 03:15",
-    "minutes": 364
-   },
    {
     "start": "2026-12-07 03:15",
     "end": "2026-12-07 11:57",
@@ -490,6 +477,11 @@
     "start": "2026-12-11 03:49",
     "end": "2026-12-11 19:24",
     "minutes": 935
+   },
+   {
+    "start": "2026-12-11 19:24",
+    "end": "2026-12-12 10:55",
+    "minutes": 931
    }
   ]
  },
