@@ -232,3 +232,7 @@ date,week,weekday,start,slot,film,tickets_est,last_seen_min_before,status,film_e
 2026-12-11,2026-W50,ו',15:20,צהריים (12-16),לראות את הכל,0,691,partial,You Can See Everything,174,en,לב 1,github,
 2026-12-11,2026-W50,ו',18:50,ערב מוקדם (16-19),אני רוקי,0,901,partial,I Play Rocky,128,en,לב 1,github,
 2026-12-11,2026-W50,ו',21:30,ערב (19+),לראות את הכל,6,126,partial,You Can See Everything,174,en,לב 1,github,
+2026-12-12,2026-W50,ש',11:00,בוקר (<12),לראות את הכל,8,5,final,You Can See Everything,174,en,לב 1,github,
+2026-12-12,2026-W50,ש',14:30,צהריים (12-16),סוס פרא תשע,7,215,partial,Wild Horse Nine,118,en,לב 1,github,
+2026-12-12,2026-W50,ש',17:00,ערב מוקדם (16-19),אני רוקי,6,365,partial,I Play Rocky,128,en,לב 1,github,
+2026-12-12,2026-W50,ש',19:40,ערב (19+),לראות את הכל,4,525,partial,You Can See Everything,174,en,לב 1,github,
