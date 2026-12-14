@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14 07:13",
- "screenings_total": 239,
+ "generated_at": "2026-12-15 00:55",
+ "screenings_total": 242,
  "screenings_final": 64,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -25,7 +25,7 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2026-12-13",
+ "last_screening": "2026-12-14",
  "avg_per_screening": 12.9,
  "by_weekday": {
   "א'": {
@@ -289,30 +289,6 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-14",
-   "weekday": "ב'",
-   "start": "16:20",
-   "film": "אני רוקי",
-   "sold_so_far": 2,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-14",
-   "weekday": "ב'",
-   "start": "19:00",
-   "film": "טרום בכורה - הבית על שפת האגם",
-   "sold_so_far": 47,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-14",
-   "weekday": "ב'",
-   "start": "22:00",
-   "film": "סוס פרא תשע",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-15",
    "weekday": "ג'",
    "start": "10:50",
@@ -325,7 +301,7 @@
    "weekday": "ג'",
    "start": "13:25",
    "film": "לראות את הכל",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -341,7 +317,7 @@
    "weekday": "ג'",
    "start": "18:45",
    "film": "אני רוקי",
-   "sold_so_far": 2,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -373,7 +349,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "טרום בכורה מיוחד למנויי לב - פיורד",
-   "sold_so_far": 44,
+   "sold_so_far": 48,
    "excluded": ""
   },
   {
@@ -390,11 +366,6 @@
   "ok": 13,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-08 10:40",
-    "end": "2026-12-08 22:54",
-    "minutes": 734
-   },
    {
     "start": "2026-12-08 22:54",
     "end": "2026-12-09 07:23",
@@ -439,6 +410,11 @@
     "start": "2026-12-13 16:22",
     "end": "2026-12-14 07:13",
     "minutes": 891
+   },
+   {
+    "start": "2026-12-14 07:13",
+    "end": "2026-12-15 00:55",
+    "minutes": 1062
    }
   ]
  },
