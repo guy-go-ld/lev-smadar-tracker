@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13 16:22",
- "screenings_total": 238,
+ "generated_at": "2026-12-14 07:13",
+ "screenings_total": 239,
  "screenings_final": 64,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -289,14 +289,6 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-13",
-   "weekday": "א'",
-   "start": "22:15",
-   "film": "אני רוקי",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-14",
    "weekday": "ב'",
    "start": "16:20",
@@ -309,7 +301,7 @@
    "weekday": "ב'",
    "start": "19:00",
    "film": "טרום בכורה - הבית על שפת האגם",
-   "sold_so_far": 43,
+   "sold_so_far": 47,
    "excluded": ""
   },
   {
@@ -389,20 +381,15 @@
    "weekday": "ב'",
    "start": "19:30",
    "film": "הוסטל ז'בוטינסקי + שיח יוצרת",
-   "sold_so_far": 1,
+   "sold_so_far": 3,
    "excluded": ""
   }
  ],
  "coverage_7d": {
-  "runs": 14,
-  "ok": 14,
+  "runs": 13,
+  "ok": 13,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-08 01:44",
-    "end": "2026-12-08 10:40",
-    "minutes": 536
-   },
    {
     "start": "2026-12-08 10:40",
     "end": "2026-12-08 22:54",
@@ -447,6 +434,11 @@
     "start": "2026-12-13 03:03",
     "end": "2026-12-13 16:22",
     "minutes": 799
+   },
+   {
+    "start": "2026-12-13 16:22",
+    "end": "2026-12-14 07:13",
+    "minutes": 891
    }
   ]
  },
