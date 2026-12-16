@@ -244,3 +244,5 @@ date,week,weekday,start,slot,film,tickets_est,last_seen_min_before,status,film_e
 2026-12-15,2026-W51,ג',10:50,בוקר (<12),אני רוקי,0,595,partial,I Play Rocky,128,en,לב 1,github,
 2026-12-15,2026-W51,ג',13:25,צהריים (12-16),לראות את הכל,2,750,partial,You Can See Everything,174,en,לב 1,github,
 2026-12-15,2026-W51,ג',16:45,ערב מוקדם (16-19),לאן لوين,0,950,partial,Where To,95,he,לב 1,github,
+2026-12-15,2026-W51,ג',18:45,ערב מוקדם (16-19),אני רוקי,9,10,final,I Play Rocky,128,en,לב 1,github,
+2026-12-15,2026-W51,ג',21:15,ערב (19+),לראות את הכל,2,160,partial,You Can See Everything,174,en,לב 1,github,
