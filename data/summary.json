@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 02:33",
+ "generated_at": "2026-12-17 08:35",
  "screenings_total": 249,
  "screenings_final": 66,
  "screenings_excluded": 37,
@@ -362,7 +362,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "טרום בכורה מיוחד למנויי לב - פיורד",
-   "sold_so_far": 53,
+   "sold_so_far": 51,
    "excluded": ""
   },
   {
@@ -503,15 +503,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 12,
-  "ok": 12,
+  "runs": 13,
+  "ok": 13,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-11 03:49",
-    "end": "2026-12-11 19:24",
-    "minutes": 935
-   },
    {
     "start": "2026-12-11 19:24",
     "end": "2026-12-12 10:55",
@@ -556,6 +551,11 @@
     "start": "2026-12-16 20:28",
     "end": "2026-12-17 02:33",
     "minutes": 365
+   },
+   {
+    "start": "2026-12-17 02:33",
+    "end": "2026-12-17 08:35",
+    "minutes": 362
    }
   ]
  },
