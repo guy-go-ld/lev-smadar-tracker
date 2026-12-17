@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17 08:35",
+ "generated_at": "2026-12-17 15:46",
  "screenings_total": 249,
  "screenings_final": 66,
  "screenings_excluded": 37,
@@ -298,7 +298,7 @@
    "weekday": "ה'",
    "start": "16:30",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 2,
+   "sold_so_far": 3,
    "excluded": ""
   },
   {
@@ -306,7 +306,7 @@
    "weekday": "ה'",
    "start": "18:50",
    "film": "אני רוקי",
-   "sold_so_far": 2,
+   "sold_so_far": 7,
    "excluded": ""
   },
   {
@@ -362,7 +362,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "טרום בכורה מיוחד למנויי לב - פיורד",
-   "sold_so_far": 51,
+   "sold_so_far": 72,
    "excluded": ""
   },
   {
@@ -378,7 +378,7 @@
    "weekday": "ש'",
    "start": "16:25",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -500,6 +500,22 @@
    "film": "הוסטל ז'בוטינסקי + שיח יוצרת",
    "sold_so_far": 8,
    "excluded": ""
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "ש'",
+   "start": "10:30",
+   "film": "מועדון שבת בבוקר בלב סמדר - הבכורה",
+   "sold_so_far": 0,
+   "excluded": ""
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "ג'",
+   "start": "19:00",
+   "film": "טרום בכורה - אלסינור",
+   "sold_so_far": 0,
+   "excluded": ""
   }
  ],
  "coverage_7d": {
@@ -507,11 +523,6 @@
   "ok": 13,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-11 19:24",
-    "end": "2026-12-12 10:55",
-    "minutes": 931
-   },
    {
     "start": "2026-12-12 10:55",
     "end": "2026-12-13 03:03",
@@ -556,6 +567,11 @@
     "start": "2026-12-17 02:33",
     "end": "2026-12-17 08:35",
     "minutes": 362
+   },
+   {
+    "start": "2026-12-17 08:35",
+    "end": "2026-12-17 15:46",
+    "minutes": 431
    }
   ]
  },
