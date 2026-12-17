@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16 20:28",
- "screenings_total": 248,
- "screenings_final": 65,
+ "generated_at": "2026-12-17 02:33",
+ "screenings_total": 249,
+ "screenings_final": 66,
  "screenings_excluded": 37,
  "excluded_events": {
   "חול המועד סוכות": {
@@ -44,9 +44,9 @@
    "total": 196
   },
   "ד'": {
-   "screenings": 4,
-   "avg": 6.8,
-   "total": 27
+   "screenings": 5,
+   "avg": 7.8,
+   "total": 39
   },
   "ה'": {
    "screenings": 7,
@@ -81,9 +81,9 @@
    "total": 317
   },
   "ערב (19+)": {
-   "screenings": 21,
-   "avg": 9.8,
-   "total": 206
+   "screenings": 22,
+   "avg": 9.9,
+   "total": 218
   }
  },
  "by_weekday_slot": {
@@ -183,9 +183,9 @@
    "total": 20
   },
   "ד'|ערב (19+)": {
-   "screenings": 2,
-   "avg": 3.5,
-   "total": 7
+   "screenings": 3,
+   "avg": 6.3,
+   "total": 19
   }
  },
  "by_week": {
@@ -220,9 +220,9 @@
    "total": 17
   },
   "2026-W51": {
-   "screenings": 1,
-   "avg": 9.0,
-   "total": 9
+   "screenings": 2,
+   "avg": 10.5,
+   "total": 21
   }
  },
  "by_film": {
@@ -271,15 +271,15 @@
    "avg": 7.4,
    "total": 37
   },
+  "לראות את הכל": {
+   "screenings": 2,
+   "avg": 10.0,
+   "total": 20
+  },
   "אני רוקי": {
    "screenings": 2,
    "avg": 7.0,
    "total": 14
-  },
-  "לראות את הכל": {
-   "screenings": 1,
-   "avg": 8.0,
-   "total": 8
   },
   "סוס פרא תשע": {
    "screenings": 1,
@@ -293,14 +293,6 @@
   }
  },
  "upcoming": [
-  {
-   "date": "2026-12-16",
-   "weekday": "ד'",
-   "start": "20:40",
-   "film": "לראות את הכל",
-   "sold_so_far": 12,
-   "excluded": ""
-  },
   {
    "date": "2026-12-17",
    "weekday": "ה'",
@@ -354,7 +346,7 @@
    "weekday": "ו'",
    "start": "18:50",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -516,11 +508,6 @@
   "expected_baseline": 336,
   "gaps_over_45min": [
    {
-    "start": "2026-12-10 10:23",
-    "end": "2026-12-11 03:49",
-    "minutes": 1046
-   },
-   {
     "start": "2026-12-11 03:49",
     "end": "2026-12-11 19:24",
     "minutes": 935
@@ -564,6 +551,11 @@
     "start": "2026-12-16 09:47",
     "end": "2026-12-16 20:28",
     "minutes": 641
+   },
+   {
+    "start": "2026-12-16 20:28",
+    "end": "2026-12-17 02:33",
+    "minutes": 365
    }
   ]
  },
