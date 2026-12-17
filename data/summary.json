@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-17 20:42",
- "screenings_total": 251,
+ "generated_at": "2026-12-18 00:32",
+ "screenings_total": 252,
  "screenings_final": 66,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -294,14 +294,6 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-17",
-   "weekday": "ה'",
-   "start": "21:20",
-   "film": "קלאב קיד",
-   "sold_so_far": 1,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-18",
    "weekday": "ו'",
    "start": "11:00",
@@ -346,7 +338,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "טרום בכורה מיוחד למנויי לב - פיורד",
-   "sold_so_far": 72,
+   "sold_so_far": 74,
    "excluded": ""
   },
   {
@@ -378,7 +370,7 @@
    "weekday": "ש'",
    "start": "21:00",
    "film": "סוס פרא תשע",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -503,15 +495,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 14,
-  "ok": 14,
+  "runs": 15,
+  "ok": 15,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-13 03:03",
-    "end": "2026-12-13 16:22",
-    "minutes": 799
-   },
    {
     "start": "2026-12-13 16:22",
     "end": "2026-12-14 07:13",
@@ -556,6 +543,11 @@
     "start": "2026-12-17 15:46",
     "end": "2026-12-17 20:42",
     "minutes": 296
+   },
+   {
+    "start": "2026-12-17 20:42",
+    "end": "2026-12-18 00:32",
+    "minutes": 230
    }
   ]
  },
