@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18 09:20",
- "screenings_total": 252,
+ "generated_at": "2026-12-18 16:11",
+ "screenings_total": 255,
  "screenings_final": 66,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -25,7 +25,7 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2026-12-17",
+ "last_screening": "2026-12-18",
  "avg_per_screening": 12.8,
  "by_weekday": {
   "א'": {
@@ -296,33 +296,9 @@
   {
    "date": "2026-12-18",
    "weekday": "ו'",
-   "start": "11:00",
-   "film": "לאן لوين",
-   "sold_so_far": 2,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "ו'",
-   "start": "13:00",
-   "film": "סוס פרא תשע",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "ו'",
-   "start": "15:30",
-   "film": "לראות את הכל",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-18",
-   "weekday": "ו'",
    "start": "18:50",
    "film": "אני רוקי",
-   "sold_so_far": 4,
+   "sold_so_far": 10,
    "excluded": ""
   },
   {
@@ -330,7 +306,7 @@
    "weekday": "ו'",
    "start": "21:30",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 3,
+   "sold_so_far": 5,
    "excluded": ""
   },
   {
@@ -338,7 +314,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "טרום בכורה מיוחד למנויי לב - פיורד",
-   "sold_so_far": 74,
+   "sold_so_far": 85,
    "excluded": ""
   },
   {
@@ -354,7 +330,7 @@
    "weekday": "ש'",
    "start": "16:25",
    "film": "אני רוקי",
-   "sold_so_far": 2,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -362,7 +338,7 @@
    "weekday": "ש'",
    "start": "19:00",
    "film": "הדבר עם הנוצות",
-   "sold_so_far": 0,
+   "sold_so_far": 1,
    "excluded": ""
   },
   {
@@ -495,15 +471,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 16,
-  "ok": 16,
+  "runs": 17,
+  "ok": 17,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-15 00:55",
-    "end": "2026-12-15 18:35",
-    "minutes": 1060
-   },
    {
     "start": "2026-12-15 18:35",
     "end": "2026-12-16 09:47",
@@ -548,6 +519,11 @@
     "start": "2026-12-18 03:43",
     "end": "2026-12-18 09:20",
     "minutes": 337
+   },
+   {
+    "start": "2026-12-18 09:20",
+    "end": "2026-12-18 16:11",
+    "minutes": 411
    }
   ]
  },
