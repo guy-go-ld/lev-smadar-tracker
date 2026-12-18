@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18 20:58",
- "screenings_total": 256,
+ "generated_at": "2026-12-19 00:41",
+ "screenings_total": 257,
  "screenings_final": 66,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -294,19 +294,11 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-18",
-   "weekday": "ו'",
-   "start": "21:30",
-   "film": "הבית על שפת האגם",
-   "sold_so_far": 5,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-19",
    "weekday": "ש'",
    "start": "10:30",
    "film": "טרום בכורה מיוחד למנויי לב - פיורד",
-   "sold_so_far": 93,
+   "sold_so_far": 97,
    "excluded": ""
   },
   {
@@ -322,7 +314,7 @@
    "weekday": "ש'",
    "start": "16:25",
    "film": "אני רוקי",
-   "sold_so_far": 4,
+   "sold_so_far": 5,
    "excluded": ""
   },
   {
@@ -463,15 +455,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 17,
-  "ok": 17,
+  "runs": 18,
+  "ok": 18,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-16 09:47",
-    "end": "2026-12-16 20:28",
-    "minutes": 641
-   },
    {
     "start": "2026-12-16 20:28",
     "end": "2026-12-17 02:33",
@@ -516,6 +503,11 @@
     "start": "2026-12-18 16:11",
     "end": "2026-12-18 20:58",
     "minutes": 287
+   },
+   {
+    "start": "2026-12-18 20:58",
+    "end": "2026-12-19 00:41",
+    "minutes": 223
    }
   ]
  },
