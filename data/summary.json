@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 03:43",
+ "generated_at": "2026-12-18 09:20",
  "screenings_total": 252,
  "screenings_final": 66,
  "screenings_excluded": 37,
@@ -330,7 +330,7 @@
    "weekday": "ו'",
    "start": "21:30",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 2,
+   "sold_so_far": 3,
    "excluded": ""
   },
   {
@@ -500,11 +500,6 @@
   "expected_baseline": 336,
   "gaps_over_45min": [
    {
-    "start": "2026-12-14 07:13",
-    "end": "2026-12-15 00:55",
-    "minutes": 1062
-   },
-   {
     "start": "2026-12-15 00:55",
     "end": "2026-12-15 18:35",
     "minutes": 1060
@@ -548,6 +543,11 @@
     "start": "2026-12-18 00:32",
     "end": "2026-12-18 03:43",
     "minutes": 191
+   },
+   {
+    "start": "2026-12-18 03:43",
+    "end": "2026-12-18 09:20",
+    "minutes": 337
    }
   ]
  },
