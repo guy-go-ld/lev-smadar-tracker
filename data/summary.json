@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 22:32",
+ "generated_at": "2026-12-20 01:28",
  "screenings_total": 262,
  "screenings_final": 66,
  "screenings_excluded": 37,
@@ -322,7 +322,7 @@
    "weekday": "ב'",
    "start": "20:00",
    "film": "לראות את הכל",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -415,15 +415,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 22,
-  "ok": 22,
+  "runs": 23,
+  "ok": 23,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-18 00:32",
-    "end": "2026-12-18 03:43",
-    "minutes": 191
-   },
    {
     "start": "2026-12-18 03:43",
     "end": "2026-12-18 09:20",
@@ -468,6 +463,11 @@
     "start": "2026-12-19 19:37",
     "end": "2026-12-19 22:32",
     "minutes": 175
+   },
+   {
+    "start": "2026-12-19 22:32",
+    "end": "2026-12-20 01:28",
+    "minutes": 176
    }
   ]
  },
