@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 00:41",
+ "generated_at": "2026-12-19 03:43",
  "screenings_total": 257,
  "screenings_final": 66,
  "screenings_excluded": 37,
@@ -455,15 +455,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 18,
-  "ok": 18,
+  "runs": 19,
+  "ok": 19,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-16 20:28",
-    "end": "2026-12-17 02:33",
-    "minutes": 365
-   },
    {
     "start": "2026-12-17 02:33",
     "end": "2026-12-17 08:35",
@@ -508,6 +503,11 @@
     "start": "2026-12-18 20:58",
     "end": "2026-12-19 00:41",
     "minutes": 223
+   },
+   {
+    "start": "2026-12-19 00:41",
+    "end": "2026-12-19 03:43",
+    "minutes": 182
    }
   ]
  },
