@@ -258,3 +258,5 @@ date,week,weekday,start,slot,film,tickets_est,last_seen_min_before,status,film_e
 2026-12-18,2026-W51,ו',21:30,ערב (19+),הבית על שפת האגם,5,32,partial,Visitation,118,de,לב 1,github,
 2026-12-19,2026-W51,ש',10:30,בוקר (<12),טרום בכורה מיוחד למנויי לב - פיורד,101,89,partial,Fjord,146,no,לב 1,github,
 2026-12-19,2026-W51,ש',14:00,צהריים (12-16),הבית על שפת האגם,10,299,partial,Visitation,118,de,לב 1,github,
+2026-12-19,2026-W51,ש',16:25,ערב מוקדם (16-19),אני רוקי,10,78,partial,I Play Rocky,128,en,לב 1,github,
+2026-12-19,2026-W51,ש',19:00,ערב (19+),הדבר עם הנוצות,1,233,partial,The Thing With Feathers,98,en,לב 1,github,
