@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20 04:17",
+ "generated_at": "2026-12-20 10:28",
  "screenings_total": 262,
  "screenings_final": 66,
  "screenings_excluded": 37,
@@ -314,7 +314,7 @@
    "weekday": "ב'",
    "start": "17:30",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 3,
    "excluded": ""
   },
   {
@@ -322,7 +322,7 @@
    "weekday": "ב'",
    "start": "20:00",
    "film": "לראות את הכל",
-   "sold_so_far": 2,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -346,7 +346,7 @@
    "weekday": "ג'",
    "start": "15:40",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 2,
+   "sold_so_far": 5,
    "excluded": ""
   },
   {
@@ -378,7 +378,7 @@
    "weekday": "ד'",
    "start": "18:50",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -394,7 +394,7 @@
    "weekday": "ב'",
    "start": "19:30",
    "film": "הוסטל ז'בוטינסקי + שיח יוצרת",
-   "sold_so_far": 8,
+   "sold_so_far": 10,
    "excluded": ""
   },
   {
@@ -415,15 +415,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 23,
-  "ok": 23,
+  "runs": 24,
+  "ok": 24,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-18 09:20",
-    "end": "2026-12-18 16:11",
-    "minutes": 411
-   },
    {
     "start": "2026-12-18 16:11",
     "end": "2026-12-18 20:58",
@@ -468,6 +463,11 @@
     "start": "2026-12-20 01:28",
     "end": "2026-12-20 04:17",
     "minutes": 169
+   },
+   {
+    "start": "2026-12-20 04:17",
+    "end": "2026-12-20 10:27",
+    "minutes": 370
    }
   ]
  },
