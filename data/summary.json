@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20 10:28",
- "screenings_total": 262,
+ "generated_at": "2026-12-20 16:46",
+ "screenings_total": 263,
  "screenings_final": 66,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -25,7 +25,7 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2026-12-19",
+ "last_screening": "2026-12-20",
  "avg_per_screening": 12.8,
  "by_weekday": {
   "א'": {
@@ -296,14 +296,6 @@
   {
    "date": "2026-12-20",
    "weekday": "א'",
-   "start": "16:20",
-   "film": "הבית על שפת האגם",
-   "sold_so_far": 1,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-20",
-   "weekday": "א'",
    "start": "22:10",
    "film": "קלאב קיד",
    "sold_so_far": 0,
@@ -314,7 +306,7 @@
    "weekday": "ב'",
    "start": "17:30",
    "film": "אני רוקי",
-   "sold_so_far": 3,
+   "sold_so_far": 5,
    "excluded": ""
   },
   {
@@ -346,7 +338,7 @@
    "weekday": "ג'",
    "start": "15:40",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 5,
+   "sold_so_far": 6,
    "excluded": ""
   },
   {
@@ -354,7 +346,7 @@
    "weekday": "ג'",
    "start": "18:10",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -402,7 +394,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "מועדון שבת בבוקר בלב סמדר - הבכורה",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -419,11 +411,6 @@
   "ok": 24,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-18 16:11",
-    "end": "2026-12-18 20:58",
-    "minutes": 287
-   },
    {
     "start": "2026-12-18 20:58",
     "end": "2026-12-19 00:41",
@@ -468,6 +455,11 @@
     "start": "2026-12-20 04:17",
     "end": "2026-12-20 10:27",
     "minutes": 370
+   },
+   {
+    "start": "2026-12-20 10:27",
+    "end": "2026-12-20 16:46",
+    "minutes": 379
    }
   ]
  },
