@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20 20:55",
- "screenings_total": 263,
+ "generated_at": "2026-12-21 00:13",
+ "screenings_total": 264,
  "screenings_final": 66,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -294,14 +294,6 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-20",
-   "weekday": "א'",
-   "start": "22:10",
-   "film": "קלאב קיד",
-   "sold_so_far": 3,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-21",
    "weekday": "ב'",
    "start": "17:30",
@@ -314,7 +306,7 @@
    "weekday": "ב'",
    "start": "20:00",
    "film": "לראות את הכל",
-   "sold_so_far": 7,
+   "sold_so_far": 9,
    "excluded": ""
   },
   {
@@ -338,7 +330,7 @@
    "weekday": "ג'",
    "start": "15:40",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 6,
+   "sold_so_far": 7,
    "excluded": ""
   },
   {
@@ -407,15 +399,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 25,
-  "ok": 25,
+  "runs": 26,
+  "ok": 26,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-19 00:41",
-    "end": "2026-12-19 03:43",
-    "minutes": 182
-   },
    {
     "start": "2026-12-19 03:43",
     "end": "2026-12-19 09:01",
@@ -460,6 +447,11 @@
     "start": "2026-12-20 16:46",
     "end": "2026-12-20 20:55",
     "minutes": 249
+   },
+   {
+    "start": "2026-12-20 20:55",
+    "end": "2026-12-21 00:13",
+    "minutes": 198
    }
   ]
  },
