@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20 16:46",
+ "generated_at": "2026-12-20 20:55",
  "screenings_total": 263,
  "screenings_final": 66,
  "screenings_excluded": 37,
@@ -298,7 +298,7 @@
    "weekday": "א'",
    "start": "22:10",
    "film": "קלאב קיד",
-   "sold_so_far": 0,
+   "sold_so_far": 3,
    "excluded": ""
   },
   {
@@ -314,7 +314,7 @@
    "weekday": "ב'",
    "start": "20:00",
    "film": "לראות את הכל",
-   "sold_so_far": 4,
+   "sold_so_far": 7,
    "excluded": ""
   },
   {
@@ -330,7 +330,7 @@
    "weekday": "ג'",
    "start": "13:30",
    "film": "הדבר עם הנוצות",
-   "sold_so_far": 0,
+   "sold_so_far": 1,
    "excluded": ""
   },
   {
@@ -407,15 +407,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 24,
-  "ok": 24,
+  "runs": 25,
+  "ok": 25,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-18 20:58",
-    "end": "2026-12-19 00:41",
-    "minutes": 223
-   },
    {
     "start": "2026-12-19 00:41",
     "end": "2026-12-19 03:43",
@@ -460,6 +455,11 @@
     "start": "2026-12-20 10:27",
     "end": "2026-12-20 16:46",
     "minutes": 379
+   },
+   {
+    "start": "2026-12-20 16:46",
+    "end": "2026-12-20 20:55",
+    "minutes": 249
    }
   ]
  },
