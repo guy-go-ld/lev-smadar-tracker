@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21 19:12",
- "screenings_total": 265,
+ "generated_at": "2026-12-22 01:38",
+ "screenings_total": 266,
  "screenings_final": 66,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -294,14 +294,6 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-21",
-   "weekday": "ב'",
-   "start": "20:00",
-   "film": "לראות את הכל",
-   "sold_so_far": 21,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-22",
    "weekday": "ג'",
    "start": "11:00",
@@ -322,7 +314,7 @@
    "weekday": "ג'",
    "start": "15:40",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 9,
+   "sold_so_far": 11,
    "excluded": ""
   },
   {
@@ -346,7 +338,7 @@
    "weekday": "ד'",
    "start": "16:30",
    "film": "סוס פרא תשע",
-   "sold_so_far": 2,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -354,7 +346,7 @@
    "weekday": "ד'",
    "start": "18:50",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 4,
+   "sold_so_far": 6,
    "excluded": ""
   },
   {
@@ -378,7 +370,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "מועדון שבת בבוקר בלב סמדר - הבכורה",
-   "sold_so_far": 17,
+   "sold_so_far": 19,
    "excluded": ""
   },
   {
@@ -395,11 +387,6 @@
   "ok": 28,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-19 19:37",
-    "end": "2026-12-19 22:32",
-    "minutes": 175
-   },
    {
     "start": "2026-12-19 22:32",
     "end": "2026-12-20 01:28",
@@ -444,6 +431,11 @@
     "start": "2026-12-21 09:35",
     "end": "2026-12-21 19:12",
     "minutes": 577
+   },
+   {
+    "start": "2026-12-21 19:12",
+    "end": "2026-12-22 01:38",
+    "minutes": 386
    }
   ]
  },
