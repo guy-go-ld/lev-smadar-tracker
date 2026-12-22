@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22 20:34",
- "screenings_total": 270,
- "screenings_final": 66,
+ "generated_at": "2026-12-23 01:32",
+ "screenings_total": 271,
+ "screenings_final": 67,
  "screenings_excluded": 37,
  "excluded_events": {
   "חול המועד סוכות": {
@@ -39,9 +39,9 @@
    "total": 51
   },
   "ג'": {
-   "screenings": 12,
-   "avg": 16.3,
-   "total": 196
+   "screenings": 13,
+   "avg": 15.9,
+   "total": 207
   },
   "ד'": {
    "screenings": 5,
@@ -81,9 +81,9 @@
    "total": 317
   },
   "ערב (19+)": {
-   "screenings": 22,
-   "avg": 9.9,
-   "total": 218
+   "screenings": 23,
+   "avg": 10.0,
+   "total": 229
   }
  },
  "by_weekday_slot": {
@@ -128,9 +128,9 @@
    "total": 114
   },
   "ג'|ערב (19+)": {
-   "screenings": 2,
+   "screenings": 3,
    "avg": 11.0,
-   "total": 22
+   "total": 33
   },
   "ה'|ערב מוקדם (16-19)": {
    "screenings": 4,
@@ -223,6 +223,11 @@
    "screenings": 2,
    "avg": 10.5,
    "total": 21
+  },
+  "2026-W52": {
+   "screenings": 1,
+   "avg": 11.0,
+   "total": 11
   }
  },
  "by_film": {
@@ -272,9 +277,9 @@
    "total": 37
   },
   "לראות את הכל": {
-   "screenings": 2,
-   "avg": 10.0,
-   "total": 20
+   "screenings": 3,
+   "avg": 10.3,
+   "total": 31
   },
   "אני רוקי": {
    "screenings": 2,
@@ -293,14 +298,6 @@
   }
  },
  "upcoming": [
-  {
-   "date": "2026-12-22",
-   "weekday": "ג'",
-   "start": "20:45",
-   "film": "לראות את הכל",
-   "sold_so_far": 11,
-   "excluded": ""
-  },
   {
    "date": "2026-12-23",
    "weekday": "ד'",
@@ -519,15 +516,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 30,
-  "ok": 30,
+  "runs": 31,
+  "ok": 31,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-20 10:27",
-    "end": "2026-12-20 16:46",
-    "minutes": 379
-   },
    {
     "start": "2026-12-20 16:46",
     "end": "2026-12-20 20:55",
@@ -572,6 +564,11 @@
     "start": "2026-12-22 13:50",
     "end": "2026-12-22 20:34",
     "minutes": 404
+   },
+   {
+    "start": "2026-12-22 20:34",
+    "end": "2026-12-23 01:32",
+    "minutes": 298
    }
   ]
  },
