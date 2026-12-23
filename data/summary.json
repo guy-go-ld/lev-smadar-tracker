@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23 12:56",
- "screenings_total": 271,
+ "generated_at": "2026-12-23 19:49",
+ "screenings_total": 273,
  "screenings_final": 67,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -25,7 +25,7 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2026-12-22",
+ "last_screening": "2026-12-23",
  "avg_per_screening": 12.8,
  "by_weekday": {
   "א'": {
@@ -301,25 +301,9 @@
   {
    "date": "2026-12-23",
    "weekday": "ד'",
-   "start": "16:30",
-   "film": "סוס פרא תשע",
-   "sold_so_far": 4,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "ד'",
-   "start": "18:50",
-   "film": "הבית על שפת האגם",
-   "sold_so_far": 15,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-23",
-   "weekday": "ד'",
    "start": "21:10",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -343,7 +327,7 @@
    "weekday": "ו'",
    "start": "17:00",
    "film": "לאן لوين",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -375,7 +359,7 @@
    "weekday": "ש'",
    "start": "13:10",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -516,15 +500,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 32,
-  "ok": 32,
+  "runs": 33,
+  "ok": 33,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-21 00:13",
-    "end": "2026-12-21 03:21",
-    "minutes": 188
-   },
    {
     "start": "2026-12-21 03:21",
     "end": "2026-12-21 09:35",
@@ -569,6 +548,11 @@
     "start": "2026-12-23 05:38",
     "end": "2026-12-23 12:56",
     "minutes": 438
+   },
+   {
+    "start": "2026-12-23 12:56",
+    "end": "2026-12-23 19:49",
+    "minutes": 413
    }
   ]
  },

@@ -270,3 +270,5 @@ date,week,weekday,start,slot,film,tickets_est,last_seen_min_before,status,film_e
 2026-12-22,2026-W52,ג',15:40,צהריים (12-16),הבית על שפת האגם,14,110,partial,Visitation,118,de,לב 1,github,
 2026-12-22,2026-W52,ג',18:10,ערב מוקדם (16-19),אני רוקי,4,260,partial,I Play Rocky,128,en,לב 1,github,
 2026-12-22,2026-W52,ג',20:45,ערב (19+),לראות את הכל,11,11,final,You Can See Everything,174,en,לב 1,github,
+2026-12-23,2026-W52,ד',16:30,ערב מוקדם (16-19),סוס פרא תשע,4,214,partial,Wild Horse Nine,118,en,לב 1,github,
+2026-12-23,2026-W52,ד',18:50,ערב מוקדם (16-19),הבית על שפת האגם,15,354,partial,Visitation,118,de,לב 1,github,
