@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-23 19:49",
- "screenings_total": 273,
+ "generated_at": "2026-12-24 00:24",
+ "screenings_total": 274,
  "screenings_final": 67,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -299,19 +299,11 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-23",
-   "weekday": "ד'",
-   "start": "21:10",
-   "film": "אני רוקי",
-   "sold_so_far": 2,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-24",
    "weekday": "ה'",
    "start": "16:30",
    "film": "גירושים: סיפור אהבה",
-   "sold_so_far": 0,
+   "sold_so_far": 1,
    "excluded": ""
   },
   {
@@ -505,11 +497,6 @@
   "expected_baseline": 336,
   "gaps_over_45min": [
    {
-    "start": "2026-12-21 03:21",
-    "end": "2026-12-21 09:35",
-    "minutes": 374
-   },
-   {
     "start": "2026-12-21 09:35",
     "end": "2026-12-21 19:12",
     "minutes": 577
@@ -553,6 +540,11 @@
     "start": "2026-12-23 12:56",
     "end": "2026-12-23 19:49",
     "minutes": 413
+   },
+   {
+    "start": "2026-12-23 19:49",
+    "end": "2026-12-24 00:24",
+    "minutes": 275
    }
   ]
  },
