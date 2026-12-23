@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 05:38",
+ "generated_at": "2026-12-23 12:56",
  "screenings_total": 271,
  "screenings_final": 67,
  "screenings_excluded": 37,
@@ -311,7 +311,7 @@
    "weekday": "ד'",
    "start": "18:50",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 10,
+   "sold_so_far": 15,
    "excluded": ""
   },
   {
@@ -503,7 +503,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "מועדון שבת בבוקר בלב סמדר - הבכורה",
-   "sold_so_far": 19,
+   "sold_so_far": 21,
    "excluded": ""
   },
   {
@@ -520,11 +520,6 @@
   "ok": 32,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-20 20:55",
-    "end": "2026-12-21 00:13",
-    "minutes": 198
-   },
    {
     "start": "2026-12-21 00:13",
     "end": "2026-12-21 03:21",
@@ -569,6 +564,11 @@
     "start": "2026-12-23 01:32",
     "end": "2026-12-23 05:38",
     "minutes": 246
+   },
+   {
+    "start": "2026-12-23 05:38",
+    "end": "2026-12-23 12:56",
+    "minutes": 438
    }
   ]
  },
