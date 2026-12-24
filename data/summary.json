@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 19:02",
+ "generated_at": "2026-12-24 23:57",
  "screenings_total": 275,
  "screenings_final": 67,
  "screenings_excluded": 37,
@@ -311,7 +311,7 @@
    "weekday": "ו'",
    "start": "17:00",
    "film": "לאן لوين",
-   "sold_so_far": 2,
+   "sold_so_far": 3,
    "excluded": ""
   },
   {
@@ -391,7 +391,7 @@
    "weekday": "ב'",
    "start": "19:30",
    "film": "הוסטל ז'בוטינסקי + שיח יוצרת",
-   "sold_so_far": 10,
+   "sold_so_far": 12,
    "excluded": ""
   },
   {
@@ -489,11 +489,6 @@
   "expected_baseline": 336,
   "gaps_over_45min": [
    {
-    "start": "2026-12-22 06:16",
-    "end": "2026-12-22 13:50",
-    "minutes": 454
-   },
-   {
     "start": "2026-12-22 13:50",
     "end": "2026-12-22 20:34",
     "minutes": 404
@@ -537,6 +532,11 @@
     "start": "2026-12-24 11:52",
     "end": "2026-12-24 19:02",
     "minutes": 430
+   },
+   {
+    "start": "2026-12-24 19:02",
+    "end": "2026-12-24 23:57",
+    "minutes": 295
    }
   ]
  },
