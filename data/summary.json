@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 04:52",
+ "generated_at": "2026-12-24 11:52",
  "screenings_total": 274,
  "screenings_final": 67,
  "screenings_excluded": 37,
@@ -303,7 +303,7 @@
    "weekday": "ה'",
    "start": "16:30",
    "film": "גירושים: סיפור אהבה",
-   "sold_so_far": 1,
+   "sold_so_far": 0,
    "excluded": ""
   },
   {
@@ -359,7 +359,7 @@
    "weekday": "ש'",
    "start": "15:45",
    "film": "גירושים: סיפור אהבה",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -439,7 +439,7 @@
    "weekday": "ג'",
    "start": "18:15",
    "film": "גירושים: סיפור אהבה",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -479,7 +479,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "מועדון שבת בבוקר בלב סמדר - הבכורה",
-   "sold_so_far": 21,
+   "sold_so_far": 23,
    "excluded": ""
   },
   {
@@ -496,11 +496,6 @@
   "ok": 33,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-21 19:12",
-    "end": "2026-12-22 01:38",
-    "minutes": 386
-   },
    {
     "start": "2026-12-22 01:38",
     "end": "2026-12-22 06:16",
@@ -545,6 +540,11 @@
     "start": "2026-12-24 00:24",
     "end": "2026-12-24 04:52",
     "minutes": 268
+   },
+   {
+    "start": "2026-12-24 04:52",
+    "end": "2026-12-24 11:52",
+    "minutes": 420
    }
   ]
  },
