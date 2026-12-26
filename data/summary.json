@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 21:14",
+ "generated_at": "2026-12-27 00:51",
  "screenings_total": 284,
  "screenings_final": 68,
  "screenings_excluded": 37,
@@ -412,7 +412,7 @@
    "weekday": "ג'",
    "start": "19:00",
    "film": "טרום בכורה - אלסינור",
-   "sold_so_far": 6,
+   "sold_so_far": 8,
    "excluded": ""
   }
  ],
@@ -421,11 +421,6 @@
   "ok": 31,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-24 11:52",
-    "end": "2026-12-24 19:02",
-    "minutes": 430
-   },
    {
     "start": "2026-12-24 19:02",
     "end": "2026-12-24 23:57",
@@ -470,6 +465,11 @@
     "start": "2026-12-26 16:50",
     "end": "2026-12-26 21:14",
     "minutes": 264
+   },
+   {
+    "start": "2026-12-26 21:14",
+    "end": "2026-12-27 00:51",
+    "minutes": 217
    }
   ]
  },
