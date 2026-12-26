@@ -278,3 +278,6 @@ date,week,weekday,start,slot,film,tickets_est,last_seen_min_before,status,film_e
 2026-12-25,2026-W52,ו',17:00,ערב מוקדם (16-19),לאן لوين,7,340,partial,Where To,95,he,לב 1,github,
 2026-12-25,2026-W52,ו',19:00,ערב (19+),הבית על שפת האגם,2,17,final,Visitation,118,de,לב 1,github,
 2026-12-25,2026-W52,ו',21:30,ערב (19+),גירושים: סיפור אהבה,5,167,partial,What is Love,100,fr,לב 1,github,
+2026-12-26,2026-W52,ש',11:00,בוקר (<12),גירושים: סיפור אהבה,17,64,partial,What is Love,100,fr,לב 1,github,
+2026-12-26,2026-W52,ש',13:10,צהריים (12-16),הבית על שפת האגם,7,194,partial,Visitation,118,de,לב 1,github,
+2026-12-26,2026-W52,ש',15:45,צהריים (12-16),גירושים: סיפור אהבה,6,349,partial,What is Love,100,fr,לב 1,github,
