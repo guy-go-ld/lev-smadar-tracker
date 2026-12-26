@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26 16:50",
- "screenings_total": 282,
+ "generated_at": "2026-12-26 21:14",
+ "screenings_total": 284,
  "screenings_final": 68,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -304,22 +304,6 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-26",
-   "weekday": "ש'",
-   "start": "18:00",
-   "film": "הבית על שפת האגם",
-   "sold_so_far": 16,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-26",
-   "weekday": "ש'",
-   "start": "20:30",
-   "film": "סוס פרא תשע",
-   "sold_so_far": 9,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-27",
    "weekday": "א'",
    "start": "16:15",
@@ -332,7 +316,7 @@
    "weekday": "ב'",
    "start": "17:20",
    "film": "גירושים: סיפור אהבה",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -396,7 +380,7 @@
    "weekday": "ד'",
    "start": "16:45",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -437,11 +421,6 @@
   "ok": 31,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-24 04:52",
-    "end": "2026-12-24 11:52",
-    "minutes": 420
-   },
    {
     "start": "2026-12-24 11:52",
     "end": "2026-12-24 19:02",
@@ -486,6 +465,11 @@
     "start": "2026-12-26 09:56",
     "end": "2026-12-26 16:50",
     "minutes": 414
+   },
+   {
+    "start": "2026-12-26 16:50",
+    "end": "2026-12-26 21:14",
+    "minutes": 264
    }
   ]
  },
