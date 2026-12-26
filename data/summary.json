@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 23:39",
+ "generated_at": "2026-12-26 03:49",
  "screenings_total": 279,
  "screenings_final": 68,
  "screenings_excluded": 37,
@@ -308,7 +308,7 @@
    "weekday": "ש'",
    "start": "11:00",
    "film": "גירושים: סיפור אהבה",
-   "sold_so_far": 11,
+   "sold_so_far": 13,
    "excluded": ""
   },
   {
@@ -452,20 +452,15 @@
    "weekday": "ג'",
    "start": "19:00",
    "film": "טרום בכורה - אלסינור",
-   "sold_so_far": 2,
+   "sold_so_far": 4,
    "excluded": ""
   }
  ],
  "coverage_7d": {
-  "runs": 32,
-  "ok": 32,
+  "runs": 31,
+  "ok": 31,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-23 12:56",
-    "end": "2026-12-23 19:49",
-    "minutes": 413
-   },
    {
     "start": "2026-12-23 19:49",
     "end": "2026-12-24 00:24",
@@ -510,6 +505,11 @@
     "start": "2026-12-25 18:43",
     "end": "2026-12-25 23:39",
     "minutes": 296
+   },
+   {
+    "start": "2026-12-25 23:39",
+    "end": "2026-12-26 03:49",
+    "minutes": 250
    }
   ]
  },
