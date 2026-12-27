@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 04:12",
+ "generated_at": "2026-12-27 10:58",
  "screenings_total": 284,
  "screenings_final": 68,
  "screenings_excluded": 37,
@@ -324,7 +324,7 @@
    "weekday": "ב'",
    "start": "19:30",
    "film": "הוסטל ז'בוטינסקי + שיח יוצרת",
-   "sold_so_far": 13,
+   "sold_so_far": 15,
    "excluded": ""
   },
   {
@@ -417,15 +417,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 31,
-  "ok": 31,
+  "runs": 30,
+  "ok": 30,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-24 23:57",
-    "end": "2026-12-25 04:23",
-    "minutes": 266
-   },
    {
     "start": "2026-12-25 04:23",
     "end": "2026-12-25 11:20",
@@ -470,6 +465,11 @@
     "start": "2026-12-27 00:51",
     "end": "2026-12-27 04:12",
     "minutes": 201
+   },
+   {
+    "start": "2026-12-27 04:12",
+    "end": "2026-12-27 10:58",
+    "minutes": 406
    }
   ]
  },
