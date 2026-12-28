@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28 09:00",
- "screenings_total": 285,
+ "generated_at": "2026-12-28 19:39",
+ "screenings_total": 287,
  "screenings_final": 68,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -25,7 +25,7 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2026-12-27",
+ "last_screening": "2026-12-28",
  "avg_per_screening": 12.6,
  "by_weekday": {
   "א'": {
@@ -306,22 +306,6 @@
   {
    "date": "2026-12-28",
    "weekday": "ב'",
-   "start": "17:20",
-   "film": "גירושים: סיפור אהבה",
-   "sold_so_far": 2,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-28",
-   "weekday": "ב'",
-   "start": "19:30",
-   "film": "הוסטל ז'בוטינסקי + שיח יוצרת",
-   "sold_so_far": 18,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-28",
-   "weekday": "ב'",
    "start": "21:45",
    "film": "קלאב קיד",
    "sold_so_far": 0,
@@ -356,7 +340,7 @@
    "weekday": "ג'",
    "start": "18:15",
    "film": "גירושים: סיפור אהבה",
-   "sold_so_far": 2,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -372,7 +356,7 @@
    "weekday": "ד'",
    "start": "16:45",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 2,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -409,15 +393,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 30,
-  "ok": 30,
+  "runs": 29,
+  "ok": 29,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-26 03:49",
-    "end": "2026-12-26 09:56",
-    "minutes": 367
-   },
    {
     "start": "2026-12-26 09:56",
     "end": "2026-12-26 16:50",
@@ -462,6 +441,11 @@
     "start": "2026-12-28 02:15",
     "end": "2026-12-28 09:00",
     "minutes": 405
+   },
+   {
+    "start": "2026-12-28 09:00",
+    "end": "2026-12-28 19:39",
+    "minutes": 639
    }
   ]
  },
