@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28 02:16",
+ "generated_at": "2026-12-28 09:00",
  "screenings_total": 285,
  "screenings_final": 68,
  "screenings_excluded": 37,
@@ -388,7 +388,7 @@
    "weekday": "ד'",
    "start": "21:15",
    "film": "אני רוקי",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -413,11 +413,6 @@
   "ok": 30,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-25 23:39",
-    "end": "2026-12-26 03:49",
-    "minutes": 250
-   },
    {
     "start": "2026-12-26 03:49",
     "end": "2026-12-26 09:56",
@@ -462,6 +457,11 @@
     "start": "2026-12-27 22:35",
     "end": "2026-12-28 02:15",
     "minutes": 220
+   },
+   {
+    "start": "2026-12-28 02:15",
+    "end": "2026-12-28 09:00",
+    "minutes": 405
    }
   ]
  },
