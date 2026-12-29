@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28 19:39",
- "screenings_total": 287,
+ "generated_at": "2026-12-29 03:16",
+ "screenings_total": 288,
  "screenings_final": 68,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -304,14 +304,6 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-28",
-   "weekday": "ב'",
-   "start": "21:45",
-   "film": "קלאב קיד",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-29",
    "weekday": "ג'",
    "start": "11:00",
@@ -398,11 +390,6 @@
   "expected_baseline": 336,
   "gaps_over_45min": [
    {
-    "start": "2026-12-26 09:56",
-    "end": "2026-12-26 16:50",
-    "minutes": 414
-   },
-   {
     "start": "2026-12-26 16:50",
     "end": "2026-12-26 21:14",
     "minutes": 264
@@ -446,6 +433,11 @@
     "start": "2026-12-28 09:00",
     "end": "2026-12-28 19:39",
     "minutes": 639
+   },
+   {
+    "start": "2026-12-28 19:39",
+    "end": "2026-12-29 03:16",
+    "minutes": 457
    }
   ]
  },
