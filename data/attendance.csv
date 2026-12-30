@@ -292,3 +292,5 @@ date,week,weekday,start,slot,film,tickets_est,last_seen_min_before,status,film_e
 2026-12-29,2026-W53,ג',15:40,צהריים (12-16),אני רוקי,0,312,partial,I Play Rocky,128,en,לב 1,github,
 2026-12-29,2026-W53,ג',18:15,ערב מוקדם (16-19),גירושים: סיפור אהבה,6,467,partial,What is Love,100,fr,לב 1,github,
 2026-12-29,2026-W53,ג',20:20,ערב (19+),הבית על שפת האגם,4,96,partial,Visitation,118,de,לב 1,github,
+2026-12-30,2026-W53,ד',16:45,ערב מוקדם (16-19),הבית על שפת האגם,4,254,partial,Visitation,118,de,לב 1,github,
+2026-12-30,2026-W53,ד',19:10,ערב (19+),גירושים: סיפור אהבה,0,399,partial,What is Love,100,fr,לב 1,github,

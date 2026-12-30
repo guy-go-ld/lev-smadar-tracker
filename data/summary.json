@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30 12:31",
- "screenings_total": 293,
+ "generated_at": "2026-12-30 19:58",
+ "screenings_total": 295,
  "screenings_final": 68,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -25,7 +25,7 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2026-12-29",
+ "last_screening": "2026-12-30",
  "avg_per_screening": 12.6,
  "by_weekday": {
   "א'": {
@@ -306,25 +306,9 @@
   {
    "date": "2026-12-30",
    "weekday": "ד'",
-   "start": "16:45",
-   "film": "הבית על שפת האגם",
-   "sold_so_far": 4,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "ד'",
-   "start": "19:10",
-   "film": "גירושים: סיפור אהבה",
-   "sold_so_far": 0,
-   "excluded": ""
-  },
-  {
-   "date": "2026-12-30",
-   "weekday": "ד'",
    "start": "21:15",
    "film": "אני רוקי",
-   "sold_so_far": 2,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -396,7 +380,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "מועדון שבת בבוקר בלב סמדר - הבכורה",
-   "sold_so_far": 39,
+   "sold_so_far": 45,
    "excluded": ""
   },
   {
@@ -412,7 +396,7 @@
    "weekday": "ש'",
    "start": "16:10",
    "film": "פיורד",
-   "sold_so_far": 0,
+   "sold_so_far": 6,
    "excluded": ""
   },
   {
@@ -548,7 +532,7 @@
    "weekday": "ג'",
    "start": "19:00",
    "film": "טרום בכורה - אלסינור",
-   "sold_so_far": 8,
+   "sold_so_far": 20,
    "excluded": ""
   },
   {
@@ -561,15 +545,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 29,
-  "ok": 29,
+  "runs": 28,
+  "ok": 28,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-27 18:00",
-    "end": "2026-12-27 22:35",
-    "minutes": 275
-   },
    {
     "start": "2026-12-27 22:35",
     "end": "2026-12-28 02:15",
@@ -614,6 +593,11 @@
     "start": "2026-12-30 04:57",
     "end": "2026-12-30 12:31",
     "minutes": 454
+   },
+   {
+    "start": "2026-12-30 12:31",
+    "end": "2026-12-30 19:58",
+    "minutes": 447
    }
   ]
  },
