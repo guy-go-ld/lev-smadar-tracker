@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30 19:58",
- "screenings_total": 295,
+ "generated_at": "2026-12-31 01:29",
+ "screenings_total": 296,
  "screenings_final": 68,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -304,14 +304,6 @@
  },
  "upcoming": [
   {
-   "date": "2026-12-30",
-   "weekday": "ד'",
-   "start": "21:15",
-   "film": "אני רוקי",
-   "sold_so_far": 4,
-   "excluded": ""
-  },
-  {
    "date": "2026-12-31",
    "weekday": "ה'",
    "start": "16:30",
@@ -324,7 +316,7 @@
    "weekday": "ה'",
    "start": "18:30",
    "film": "פיורד",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -532,7 +524,7 @@
    "weekday": "ג'",
    "start": "19:00",
    "film": "טרום בכורה - אלסינור",
-   "sold_so_far": 20,
+   "sold_so_far": 22,
    "excluded": ""
   },
   {
@@ -549,11 +541,6 @@
   "ok": 28,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-27 22:35",
-    "end": "2026-12-28 02:15",
-    "minutes": 220
-   },
    {
     "start": "2026-12-28 02:15",
     "end": "2026-12-28 09:00",
@@ -598,6 +585,11 @@
     "start": "2026-12-30 12:31",
     "end": "2026-12-30 19:58",
     "minutes": 447
+   },
+   {
+    "start": "2026-12-30 19:58",
+    "end": "2026-12-31 01:29",
+    "minutes": 331
    }
   ]
  },
