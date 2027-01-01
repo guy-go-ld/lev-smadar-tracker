@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01 18:08",
- "screenings_total": 302,
+ "generated_at": "2027-01-02 00:16",
+ "screenings_total": 304,
  "screenings_final": 69,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -309,27 +309,11 @@
  },
  "upcoming": [
   {
-   "date": "2027-01-01",
-   "weekday": "ו'",
-   "start": "19:05",
-   "film": "גירושים: סיפור אהבה",
-   "sold_so_far": 2,
-   "excluded": ""
-  },
-  {
-   "date": "2027-01-01",
-   "weekday": "ו'",
-   "start": "21:15",
-   "film": "פיורד",
-   "sold_so_far": 5,
-   "excluded": ""
-  },
-  {
    "date": "2027-01-02",
    "weekday": "ש'",
    "start": "10:30",
    "film": "מועדון שבת בבוקר בלב סמדר - הבכורה",
-   "sold_so_far": 70,
+   "sold_so_far": 80,
    "excluded": ""
   },
   {
@@ -473,7 +457,7 @@
    "weekday": "ד'",
    "start": "21:30",
    "film": "הבית על שפת האגם",
-   "sold_so_far": 0,
+   "sold_so_far": 2,
    "excluded": ""
   },
   {
@@ -494,15 +478,10 @@
   }
  ],
  "coverage_7d": {
-  "runs": 28,
-  "ok": 28,
+  "runs": 27,
+  "ok": 27,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-30 00:28",
-    "end": "2026-12-30 04:57",
-    "minutes": 269
-   },
    {
     "start": "2026-12-30 04:57",
     "end": "2026-12-30 12:31",
@@ -547,6 +526,11 @@
     "start": "2027-01-01 09:44",
     "end": "2027-01-01 18:08",
     "minutes": 504
+   },
+   {
+    "start": "2027-01-01 18:08",
+    "end": "2027-01-02 00:16",
+    "minutes": 368
    }
   ]
  },
