@@ -298,3 +298,6 @@ date,week,weekday,start,slot,film,tickets_est,last_seen_min_before,status,film_e
 2026-12-31,2026-W53,ה',16:30,ערב מוקדם (16-19),גירושים: סיפור אהבה,0,161,partial,What is Love,100,fr,לב 1,github,
 2026-12-31,2026-W53,ה',18:30,ערב מוקדם (16-19),פיורד,3,281,partial,Fjord,146,no,לב 1,github,
 2026-12-31,2026-W53,ה',21:20,ערב (19+),סוס פרא תשע,8,5,final,Wild Horse Nine,118,en,לב 1,github,
+2027-01-01,2026-W53,ו',11:00,בוקר (<12),פיורד,4,76,partial,Fjord,146,no,לב 1,github,
+2027-01-01,2026-W53,ו',14:00,צהריים (12-16),אני רוקי,0,256,partial,I Play Rocky,128,en,לב 1,github,
+2027-01-01,2026-W53,ו',16:40,ערב מוקדם (16-19),הבית על שפת האגם,0,416,partial,Visitation,118,de,לב 1,github,
