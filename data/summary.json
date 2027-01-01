@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01 02:48",
+ "generated_at": "2027-01-01 09:44",
  "screenings_total": 299,
  "screenings_final": 69,
  "screenings_excluded": 37,
@@ -313,7 +313,7 @@
    "weekday": "ו'",
    "start": "11:00",
    "film": "פיורד",
-   "sold_so_far": 3,
+   "sold_so_far": 4,
    "excluded": ""
   },
   {
@@ -353,7 +353,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "מועדון שבת בבוקר בלב סמדר - הבכורה",
-   "sold_so_far": 57,
+   "sold_so_far": 61,
    "excluded": ""
   },
   {
@@ -369,7 +369,7 @@
    "weekday": "ש'",
    "start": "16:10",
    "film": "פיורד",
-   "sold_so_far": 6,
+   "sold_so_far": 8,
    "excluded": ""
   },
   {
@@ -523,11 +523,6 @@
   "expected_baseline": 336,
   "gaps_over_45min": [
    {
-    "start": "2026-12-29 10:28",
-    "end": "2026-12-29 18:44",
-    "minutes": 496
-   },
-   {
     "start": "2026-12-29 18:44",
     "end": "2026-12-30 00:28",
     "minutes": 344
@@ -571,6 +566,11 @@
     "start": "2026-12-31 21:15",
     "end": "2027-01-01 02:48",
     "minutes": 333
+   },
+   {
+    "start": "2027-01-01 02:48",
+    "end": "2027-01-01 09:44",
+    "minutes": 416
    }
   ]
  },
