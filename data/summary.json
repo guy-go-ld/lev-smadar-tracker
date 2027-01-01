@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31 21:15",
- "screenings_total": 298,
- "screenings_final": 68,
+ "generated_at": "2027-01-01 02:48",
+ "screenings_total": 299,
+ "screenings_final": 69,
  "screenings_excluded": 37,
  "excluded_events": {
   "חול המועד סוכות": {
@@ -49,9 +49,9 @@
    "total": 39
   },
   "ה'": {
-   "screenings": 7,
-   "avg": 6.7,
-   "total": 47
+   "screenings": 8,
+   "avg": 6.9,
+   "total": 55
   },
   "ו'": {
    "screenings": 12,
@@ -81,9 +81,9 @@
    "total": 317
   },
   "ערב (19+)": {
-   "screenings": 24,
+   "screenings": 25,
    "avg": 9.6,
-   "total": 231
+   "total": 239
   }
  },
  "by_weekday_slot": {
@@ -138,9 +138,9 @@
    "total": 26
   },
   "ה'|ערב (19+)": {
-   "screenings": 3,
-   "avg": 7.0,
-   "total": 21
+   "screenings": 4,
+   "avg": 7.2,
+   "total": 29
   },
   "ו'|בוקר (<12)": {
    "screenings": 2,
@@ -228,6 +228,11 @@
    "screenings": 2,
    "avg": 6.5,
    "total": 13
+  },
+  "2026-W53": {
+   "screenings": 1,
+   "avg": 8.0,
+   "total": 8
   }
  },
  "by_film": {
@@ -287,9 +292,9 @@
    "total": 14
   },
   "סוס פרא תשע": {
-   "screenings": 1,
-   "avg": 5.0,
-   "total": 5
+   "screenings": 2,
+   "avg": 6.5,
+   "total": 13
   },
   "קלאב קיד": {
    "screenings": 1,
@@ -303,14 +308,6 @@
   }
  },
  "upcoming": [
-  {
-   "date": "2026-12-31",
-   "weekday": "ה'",
-   "start": "21:20",
-   "film": "סוס פרא תשע",
-   "sold_so_far": 8,
-   "excluded": ""
-  },
   {
    "date": "2027-01-01",
    "weekday": "ו'",
@@ -356,7 +353,7 @@
    "weekday": "ש'",
    "start": "10:30",
    "film": "מועדון שבת בבוקר בלב סמדר - הבכורה",
-   "sold_so_far": 52,
+   "sold_so_far": 57,
    "excluded": ""
   },
   {
@@ -516,7 +513,7 @@
    "weekday": "ג'",
    "start": "19:15",
    "film": "אני רוצה לספר את הסיפור שלי + שיח יוצרים",
-   "sold_so_far": 16,
+   "sold_so_far": 18,
    "excluded": ""
   }
  ],
@@ -525,11 +522,6 @@
   "ok": 28,
   "expected_baseline": 336,
   "gaps_over_45min": [
-   {
-    "start": "2026-12-29 03:16",
-    "end": "2026-12-29 10:28",
-    "minutes": 432
-   },
    {
     "start": "2026-12-29 10:28",
     "end": "2026-12-29 18:44",
@@ -574,6 +566,11 @@
     "start": "2026-12-31 13:49",
     "end": "2026-12-31 21:15",
     "minutes": 446
+   },
+   {
+    "start": "2026-12-31 21:15",
+    "end": "2027-01-01 02:48",
+    "minutes": 333
    }
   ]
  },
