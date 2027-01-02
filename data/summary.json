@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02 04:45",
- "screenings_total": 304,
+ "generated_at": "2027-01-02 11:39",
+ "screenings_total": 305,
  "screenings_final": 69,
  "screenings_excluded": 37,
  "excluded_events": {
@@ -25,7 +25,7 @@
  },
  "based_on": "final",
  "first_screening": "2026-09-27",
- "last_screening": "2027-01-01",
+ "last_screening": "2027-01-02",
  "avg_per_screening": 12.6,
  "by_weekday": {
   "א'": {
@@ -311,14 +311,6 @@
   {
    "date": "2027-01-02",
    "weekday": "ש'",
-   "start": "10:30",
-   "film": "מועדון שבת בבוקר בלב סמדר - הבכורה",
-   "sold_so_far": 80,
-   "excluded": ""
-  },
-  {
-   "date": "2027-01-02",
-   "weekday": "ש'",
    "start": "14:00",
    "film": "גירושים: סיפור אהבה",
    "sold_so_far": 3,
@@ -483,11 +475,6 @@
   "expected_baseline": 336,
   "gaps_over_45min": [
    {
-    "start": "2026-12-30 12:31",
-    "end": "2026-12-30 19:58",
-    "minutes": 447
-   },
-   {
     "start": "2026-12-30 19:58",
     "end": "2026-12-31 01:29",
     "minutes": 331
@@ -531,6 +518,11 @@
     "start": "2027-01-02 00:16",
     "end": "2027-01-02 04:45",
     "minutes": 269
+   },
+   {
+    "start": "2027-01-02 04:45",
+    "end": "2027-01-02 11:39",
+    "minutes": 414
    }
   ]
  },
