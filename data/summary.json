@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02 00:16",
+ "generated_at": "2027-01-02 04:45",
  "screenings_total": 304,
  "screenings_final": 69,
  "screenings_excluded": 37,
@@ -329,7 +329,7 @@
    "weekday": "ש'",
    "start": "16:10",
    "film": "פיורד",
-   "sold_so_far": 18,
+   "sold_so_far": 20,
    "excluded": ""
   },
   {
@@ -483,11 +483,6 @@
   "expected_baseline": 336,
   "gaps_over_45min": [
    {
-    "start": "2026-12-30 04:57",
-    "end": "2026-12-30 12:31",
-    "minutes": 454
-   },
-   {
     "start": "2026-12-30 12:31",
     "end": "2026-12-30 19:58",
     "minutes": 447
@@ -531,6 +526,11 @@
     "start": "2027-01-01 18:08",
     "end": "2027-01-02 00:16",
     "minutes": 368
+   },
+   {
+    "start": "2027-01-02 00:16",
+    "end": "2027-01-02 04:45",
+    "minutes": 269
    }
   ]
  },
